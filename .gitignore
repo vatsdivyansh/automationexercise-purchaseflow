@@ -1,0 +1,11 @@
+target/
+test-output/
+extentReports/
+downloads/
+src/test/resources/Screenshots/
+*.log
+.classpath
+.project
+.settings/
+.idea/
+*.iml
